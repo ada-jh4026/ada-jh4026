@@ -1,3 +1,10 @@
+<a href="https://ada-jh4026.github.io/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/wave.png">
+    <img width="100%" src="assets/wave.gif" alt="Scientific machine learning · PyTorch, PINNs and FBPINNs">
+  </picture>
+</a>
+
 # Hi, I'm Jiale Hu (Carlos)
 
 I'm an MSc student in **Environmental Data Science and Machine Learning** at **Imperial College London**, with a background in software engineering.
@@ -9,6 +16,13 @@ I'm an MSc student in **Environmental Data Science and Machine Learning** at **I
 I'm building [SciML Bench](https://github.com/ada-jh4026/sciml-bench) to study a question about physics-informed neural networks. **When adaptive sampling concentrates on the hardest part of a differential equation, do other regions get enough training points?**
 
 The tricky part is that smaller regions naturally receive fewer points. I compare each subdomain's sample count with what uniform sampling would predict for its width. You can [explore 20 sampling rounds](https://ada-jh4026.github.io/projects/sciml-bench/) from a Burgers equation experiment in your browser.
+
+<a href="https://ada-jh4026.github.io/projects/sciml-bench/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/load.png">
+    <img width="100%" src="assets/load.gif" alt="Burgers experiment across 20 sampling rounds. Each bar compares the actual point count to uniform sampling on that subdomain.">
+  </picture>
+</a>
 
 ## Selected projects
 
