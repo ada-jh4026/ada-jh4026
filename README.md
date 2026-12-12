@@ -1,49 +1,23 @@
-# 👋 *Hello, I'm CarlossQAQ*
-[![](https://img.shields.io/badge/-@CarlossQAQ-%23181717?style=flat-square&logo=github)](https://github.com/ada-jh4026/)
-[![](https://img.shields.io/badge/-Python-%233776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![](https://img.shields.io/badge/-Google%20Colab-%23F9AB00?style=flat-square&logo=google-colab&logoColor=white)](https://colab.research.google.com/)
-[![](https://img.shields.io/website?color=ff69b4&style=flat-square&up_message=carlossqaq.github.io&url=https%3A%2F%2Fcarlossqaq.github.io)](https://ada-jh4026.github.io/)
----
-## 🚀 *About Me*
+# Hi, I'm Jiale Hu (Carlos)
 
-*I'm a passionate developer and researcher focused on:*
+I'm an MSc student in **Environmental Data Science and Machine Learning** at **Imperial College London**, with a background in software engineering.
 
-- 🤖 *Machine Learning & Deep Learning*
-- ⚙️ *Optimization Algorithms & Efficiency Tuning*
-- 🐍 *Python Enthusiast — especially in Google Colab*
-- 🧠 *Exploring better architectures for scalable and interpretable models*
-- 📐 *Interested in Mathematical Modeling and algorithmic thinking*
+[Personal website](https://ada-jh4026.github.io/) · [Projects](https://ada-jh4026.github.io/projects/) · [Study notes](https://ada-jh4026.github.io/archives/) · [中文主页](https://ada-jh4026.github.io/zh-cn/)
 
----
-## 🏆 *Achievements*
+## What I'm working on
 
-- 🎓 **Undergraduate Dissertation** — Completed *Research on Adaptive Optimization Algorithm Improvement and Deep Model Generalization Performance Enhancement*, benchmarking optimizers across ResNet-18 and BERT and investigating efficient SAM with dynamic data selection and annealing strategies.
-- 🏥 **Chinese Health Mention Dataset** — Built a Chinese Weibo dataset for health mention classification using LLM-assisted and human annotation, implemented NLP baselines, and completed the accompanying research paper.
-- 📝 **First-Author Publication** — Published a first-author paper indexed in CPCI.
-- 🏅 **Mathematical Modeling** — MCM/ICM Meritorious Winner (2024, 2025) and CUMCM Guangdong Provincial First Prize (2023, 2024, 2025).
-- 🚀 **Research Project Leadership** — Led a national-level undergraduate innovation and entrepreneurship training project.
+I'm building [SciML Bench](https://github.com/ada-jh4026/sciml-bench) to study a question about physics-informed neural networks. **When adaptive sampling concentrates on the hardest part of a differential equation, do other regions get enough training points?**
 
----
-## 🧪 *Currently Exploring*
+The tricky part is that smaller regions naturally receive fewer points. I compare each subdomain's sample count with what uniform sampling would predict for its width. You can [explore 20 sampling rounds](https://ada-jh4026.github.io/projects/sciml-bench/) from a Burgers equation experiment in your browser.
 
-- 🔍 *Gradient-based optimization techniques (Adam, RMSprop, L-BFGS)*
-- 🧬 *Neural architecture search & pruning*
-- 🧹 *Efficient training pipelines in Colab*
-- 🧩 *Code modularity and reproducibility in ML workflows*
+## Selected projects
 
----
-## 🛠️ *Tech Stack*
+- **[DeepSeek CoT Lab](https://github.com/ada-jh4026/DeepSeek-R1-Distill-Qwen-1.5B-4-bit-QLoRA-COT)** — An experiment to test whether shorter, answer-verified reasoning traces preserve math accuracy under a fixed training budget.
+- **[Logistics Load Planner](https://github.com/ada-jh4026/logistics-load-planner)** — I worked on the solver, data and experiments for a team prototype that plans delivery routes, 3D cargo placement and unloading order using simulated orders.
+- **[NooNooBook](https://github.com/ada-jh4026/NooNooBook)** — A study app that combines PDF annotation, live interpretation and AI summaries.
 
-| 💻 Languages & Frameworks | 🧰 Tools & Platforms | 🎯 Interests |
-|--------------------------|---------------------|--------------|
-| *Python* 🐍<br>*Java* ☕<br>*TensorFlow* 🔶<br>*PyTorch* 🔥 | *Google Colab* 📒<br>*Jupyter Notebook* 📓<br>*Git* 🧵<br>*VS Code* 🖥️<br>*GitLab* 🐙<br>*LeetCode* 🧠 | *Mathematical Modeling* 📐<br>*System Architecture* 🏗️<br>*Efficiency Optimization* ⚡ |
+## Earlier work
 
----
-## 📚 *Blog*
+For my undergraduate dissertation, I benchmarked optimizers on ResNet-18 and BERT and explored ways to reduce the cost of sharpness-aware minimization (SAM) through adaptive data selection.
 
-Check out my latest thoughts, experiments, and projects on my personal blog:
-🔗 [carlossqaq.github.io](https://ada-jh4026.github.io/)
-
----
-## *Studying now*
- 🔗 [Efficient ML MIT](https://www.youtube.com/playlist?list=PL80kAHvQbh-pT4lCkDT53zT8DKmhE0idB)
+I also competed in mathematical modeling, earning **MCM/ICM Meritorious Winner** in 2024 and 2025 and **CUMCM Guangdong Provincial First Prize** in 2023, 2024 and 2025.
