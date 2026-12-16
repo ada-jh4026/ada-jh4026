@@ -26,6 +26,7 @@ The tricky part is that smaller regions naturally receive fewer points. I compar
 
 ## Selected projects
 
+- **[Open-JEPA-VEM](https://github.com/ada-jh4026/Open-JEPA-VEM)** — I tested how robots use memory when cameras go dark or objects move. [Results](https://ada-jh4026.github.io/p/jepa-libero-10-r4/)
 - **[DeepSeek CoT Lab](https://github.com/ada-jh4026/DeepSeek-R1-Distill-Qwen-1.5B-4-bit-QLoRA-COT)** — An experiment to test whether shorter, answer-verified reasoning traces preserve math accuracy under a fixed training budget.
 - **[Logistics Load Planner](https://github.com/ada-jh4026/logistics-load-planner)** — I worked on the solver, data and experiments for a team prototype that plans delivery routes, 3D cargo placement and unloading order using simulated orders.
 - **[NooNooBook](https://github.com/ada-jh4026/NooNooBook)** — A study app that combines PDF annotation, live interpretation and AI summaries.
